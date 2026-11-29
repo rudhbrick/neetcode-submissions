@@ -5,8 +5,8 @@ class Solution{
         return 1+dfs(grid,r+1,c)+dfs(grid,r-1,c)+dfs(grid,r,c+1)+dfs(grid,r,c-1);
     }
     public int maxAreaOfIsland(int[][] grid){
-        int max=0;
-        for(int r=0;r<grid.length;r++) for(int c=0;c<grid[0].length;c++) if(grid[r][c]==1) max=Math.max(max,dfs(grid,r,c));
-        return max;
+        int area=0;
+        for(int r=0;r<grid.length;r++) for(int c=0;c<grid[0].length;c++) if(grid[r][c]==1) area=Math.max(area,dfs(grid,r,c));
+        return area;
     }
 }
