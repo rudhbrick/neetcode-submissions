@@ -324,6 +324,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/rudhbrick/neetcode-submissions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1901-find-a-peak-element-ii](https://github.com/rudhbrick/neetcode-submissions/tree/master/1901-find-a-peak-element-ii) |
 | [2073-time-needed-to-buy-tickets](https://github.com/rudhbrick/neetcode-submissions/tree/master/2073-time-needed-to-buy-tickets) |
+| [3005-count-elements-with-maximum-frequency](https://github.com/rudhbrick/neetcode-submissions/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -579,6 +580,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0974-subarray-sums-divisible-by-k](https://github.com/rudhbrick/neetcode-submissions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1171-remove-zero-sum-consecutive-nodes-from-linked-list](https://github.com/rudhbrick/neetcode-submissions/tree/master/1171-remove-zero-sum-consecutive-nodes-from-linked-list) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/rudhbrick/neetcode-submissions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [3005-count-elements-with-maximum-frequency](https://github.com/rudhbrick/neetcode-submissions/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -662,6 +664,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0387-first-unique-character-in-a-string](https://github.com/rudhbrick/neetcode-submissions/tree/master/0387-first-unique-character-in-a-string) |
 | [0621-task-scheduler](https://github.com/rudhbrick/neetcode-submissions/tree/master/0621-task-scheduler) |
 | [0767-reorganize-string](https://github.com/rudhbrick/neetcode-submissions/tree/master/0767-reorganize-string) |
+| [3005-count-elements-with-maximum-frequency](https://github.com/rudhbrick/neetcode-submissions/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Bracket Sequences
 |  |
 | ------- |
