@@ -8,8 +8,7 @@ class Solution{
                 left++;
             }
             st.add(s.charAt(right));
-            int curr=right-left+1;
-            longest=Math.max(longest,curr);
+            longest=Math.max(longest,right-left+1);
         }
         return longest;
     }
