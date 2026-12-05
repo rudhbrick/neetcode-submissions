@@ -325,6 +325,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [1901-find-a-peak-element-ii](https://github.com/rudhbrick/neetcode-submissions/tree/master/1901-find-a-peak-element-ii) |
 | [2073-time-needed-to-buy-tickets](https://github.com/rudhbrick/neetcode-submissions/tree/master/2073-time-needed-to-buy-tickets) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/rudhbrick/neetcode-submissions/tree/master/3005-count-elements-with-maximum-frequency) |
+| [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/rudhbrick/neetcode-submissions/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -581,6 +582,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [1171-remove-zero-sum-consecutive-nodes-from-linked-list](https://github.com/rudhbrick/neetcode-submissions/tree/master/1171-remove-zero-sum-consecutive-nodes-from-linked-list) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/rudhbrick/neetcode-submissions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/rudhbrick/neetcode-submissions/tree/master/3005-count-elements-with-maximum-frequency) |
+| [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/rudhbrick/neetcode-submissions/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -665,6 +667,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0621-task-scheduler](https://github.com/rudhbrick/neetcode-submissions/tree/master/0621-task-scheduler) |
 | [0767-reorganize-string](https://github.com/rudhbrick/neetcode-submissions/tree/master/0767-reorganize-string) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/rudhbrick/neetcode-submissions/tree/master/3005-count-elements-with-maximum-frequency) |
+| [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/rudhbrick/neetcode-submissions/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
 ## Bracket Sequences
 |  |
 | ------- |
