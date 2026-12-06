@@ -327,6 +327,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [2073-time-needed-to-buy-tickets](https://github.com/rudhbrick/neetcode-submissions/tree/master/2073-time-needed-to-buy-tickets) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/rudhbrick/neetcode-submissions/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/rudhbrick/neetcode-submissions/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
+| [3866-first-unique-even-element](https://github.com/rudhbrick/neetcode-submissions/tree/master/3866-first-unique-even-element) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -586,6 +587,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/rudhbrick/neetcode-submissions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/rudhbrick/neetcode-submissions/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/rudhbrick/neetcode-submissions/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
+| [3866-first-unique-even-element](https://github.com/rudhbrick/neetcode-submissions/tree/master/3866-first-unique-even-element) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -671,6 +673,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0767-reorganize-string](https://github.com/rudhbrick/neetcode-submissions/tree/master/0767-reorganize-string) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/rudhbrick/neetcode-submissions/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/rudhbrick/neetcode-submissions/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
+| [3866-first-unique-even-element](https://github.com/rudhbrick/neetcode-submissions/tree/master/3866-first-unique-even-element) |
 ## Bracket Sequences
 |  |
 | ------- |
