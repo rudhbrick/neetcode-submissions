@@ -10,7 +10,7 @@ class Solution{
             right=nums.length-1;
             while(left<right){
                 int sum=nums[left]+nums[right]+third;
-                if(sum<0) left ++;
+                if(sum<0) left++;
                 else if(sum>0) right--;
                 else{
                     ans.add(Arrays.asList(nums[left],nums[right],third));
