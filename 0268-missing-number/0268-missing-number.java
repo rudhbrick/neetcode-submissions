@@ -6,6 +6,6 @@ class Solution{
             if(x==1&&!st.contains(0)) return 0;
             if(!st.contains(x+1)) return x+1;
         }
-        return 0;
+        return -1;
     }
 }
