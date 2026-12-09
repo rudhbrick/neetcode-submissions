@@ -1,15 +1,15 @@
 class Solution{
-    void dfs(int[][] image,int sr,int sc,int originalColor,int color){
-        if(sr<0||sr>=image.length||sc<0||sc>=image[0].length||image[sr][sc]!=originalColor||originalColor==color) return;
+    void dfs(int[][] image,int sr,int sc,int og,int color){
+        if(sr<0||sr>=image.length||sc<0||sc>=image[0].length||image[sr][sc]!=og||og==color) return;
         image[sr][sc]=color;
-        dfs(image,sr+1,sc,originalColor,color);
-        dfs(image,sr-1,sc,originalColor,color);
-        dfs(image,sr,sc+1,originalColor,color);
-        dfs(image,sr,sc-1,originalColor,color);
+        dfs(image,sr+1,sc,og,color);
+        dfs(image,sr-1,sc,og,color);
+        dfs(image,sr,sc+1,og,color);
+        dfs(image,sr,sc-1,og,color);
     }
     public int[][] floodFill(int[][] image,int sr,int sc,int color){
-        int originalColor=image[sr][sc];
-        dfs(image,sr,sc,originalColor,color);
+        int og=image[sr][sc];
+        dfs(image,sr,sc,og,color);
         return image;
     }
 }
