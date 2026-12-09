@@ -17,7 +17,7 @@ class Solution{
                 for(int[] d:dir){
                     int nr=r+d[0],nc=c+d[1];
                     while(nr>=0&&nr<grid.length&&nc>=0&&nc<grid[0].length&&grid[nr][nc]==1){
-                        grid[nr][nc]=0;
+                        grid[nr][nc]=2;
                         q.offer(new int[]{nr,nc});
                         fresh--;
                     }
