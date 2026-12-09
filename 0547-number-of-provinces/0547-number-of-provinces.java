@@ -4,8 +4,8 @@ class Solution{
         for(int j=0;j<isConnected.length;j++) if(isConnected[city][j]==1&&!visited[j]) dfs(isConnected,visited,j);
     }
     public int findCircleNum(int[][] isConnected){
-        boolean[] visited=new boolean[isConnected.length];
         int provinces=0;
+        boolean[] visited=new boolean[isConnected.length];
         for(int i=0;i<isConnected.length;i++){
             if(!visited[i]){
                 dfs(isConnected,visited,i);
