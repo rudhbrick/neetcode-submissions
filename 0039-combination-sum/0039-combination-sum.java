@@ -3,7 +3,7 @@ class Solution{
     List<Integer> combination;
     int[] candidates;
     void backtrack(int index,int remaining){
-        if(remaining==0){
+        if(index==candidates.length&&remaining==0){
             ans.add(new ArrayList<>(combination));
             return;
         }
