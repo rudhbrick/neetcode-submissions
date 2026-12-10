@@ -7,7 +7,7 @@ class Solution{
                 int old=st.pop();
                 ans[old]=i-old;
             }
-            st.push(i);
+            st.add(i);
         }
         return ans;
     }
